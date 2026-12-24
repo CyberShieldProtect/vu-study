@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CS201 Final Term Complete File | VU Preparation 2027</title>
+<meta name="description" content="CS201 Introduction to Programming VU Final Term preparation Pakistan students: 60 solved MCQs, 15 short, 8 long questions, abbreviations and study plan. Final term 25 January 2027. Lectures 23-45.">
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.6;color:#111}@media print{a{color:#111}}</style></head>
+<body><p><a href="../../../website/index.html">VU Study Home</a> | <button onclick="window.print()">Print / PDF save karo</button></p><div># CS201 Introduction to Programming — Final Term Complete File<br>
+<br>
+**VU Final Term: 25 January 2027 se start** (official calendar: https://www.vu.edu.pk/StudentServices/AcademicCalendar). Audience: Pakistan ke Virtual University students. Ye file original tayari material hai — tamam MCQs/questions apne alfaaz mein syllabus topics par banaye gaye hain, handout ya kisi ki file copy-paste nahi, copyright clear hai.<br>
+<br>
+**Syllabus split: CS201 handout mein kul 45 lectures (Lecture 1-45) hain. Standard split — Mid Term: Lectures 1-22, Final Term: Lectures 23-45. Exact split VULMS announcement se confirm karen, kyun ke VU kabhi kabhi lecture range adjust kar sakta hai.**<br>
+<br>
+## Syllabus topics (Final Term focus, Lectures 23-45 level)<br>
+Functions (pass by value / pass by reference, function overloading, recursion, default arguments, inline functions), Pointers aur References, Dynamic Memory (new / delete, dynamic arrays), Structures, File Handling (streams, ifstream/ofstream/fstream, file modes), Classes aur Objects ki bunyad, Constructors / Destructors, Operator Overloading ka intro, Templates ka intro, Strings (C-string aur string class). Mid walay bunyadi topics (loops, arrays) final paper mein bhi aa sakte hain, is liye un ka halka revision rakhen — lekin zyada focus Lectures 23-45 par rakhen.<br>
+<br>
+## Solved MCQs (60)<br>
+<br>
+**Q1. [Functions] Pass by value mein function ke andar parameter change karne se caller ki asal variable par kya asar parta hai?**<br>
+- A. Asal variable bhi change ho jati hai<br>
+- B. Koi asar nahi, copy change hoti hai<br>
+- C. Program crash ho jata hai<br>
+- D. Variable delete ho jati hai<br>
+- **Jawab: B. Koi asar nahi, copy change hoti hai** — Pass by value mein copy jati hai, asal variable mehfooz rehti hai.<br>
+<br>
+**Q2. [Functions] Pass by reference ke liye parameter declaration mein kaun sa symbol use hota hai?**<br>
+- A. *<br>
+- B. &amp;<br>
+- C. #<br>
+- D. ::<br>
+- **Jawab: B. &amp;** — int &amp;x jaisi declaration reference parameter banati hai; change asal variable par lagta hai.<br>
+<br>
+**Q3. [Functions] Function overloading ka matlab kya hai?**<br>
+- A. Ek function ko bar bar call karna<br>
+- B. Ek hi naam ke functions, mukhtalif parameters ke saath<br>
+- C. Function ko delete karna<br>
+- D. Bohat lamba function likhna<br>
+- **Jawab: B. Ek hi naam ke functions, mukhtalif parameters ke saath** — Naam ek, parameter list mukhtalif — yehi overloading hai.<br>
+<br>
+**Q4. [Functions] Overloaded functions ko compiler kis bunyad par pehchanta hai?**<br>
+- A. Sirf return type<br>
+- B. Parameter types / tadaad<br>
+- C. Function ka rang<br>
+- D. Line number<br>
+- **Jawab: B. Parameter types / tadaad** — Sirf return type badalna overloading nahi; parameters mukhtalif hona zaroori hain.<br>
+<br>
+**Q5. [Functions] Recursion mein base case na ho to kya hoga?**<br>
+- A. Program tez chalega<br>
+- B. Infinite recursion / stack overflow<br>
+- C. Compiler khud base case bana lega<br>
+- D. Kuch nahi hoga<br>
+- **Jawab: B. Infinite recursion / stack overflow** — Base case rukne ki shart hai; na ho to calls khatam nahi hotin.<br>
+<br>
+**Q6. [Functions] Factorial ka recursive base case aam tor par kya hota hai?**<br>
+- A. n == 0 par 1 return<br>
+- B. n == 100 par 0<br>
+- C. Har bar n+1<br>
+- D. Koi base case nahi<br>
+- **Jawab: A. n == 0 par 1 return** — 0! = 1, is liye n==0 par 1 return karna base case hai.<br>
+<br>
+**Q7. [Functions] Default argument kahan diya jata hai aam tor par?**<br>
+- A. Har call mein<br>
+- B. Function declaration/prototype mein<br>
+- C. main ke bahar comment mein<br>
+- D. Sirf return mein<br>
+- **Jawab: B. Function declaration/prototype mein** — Default value prototype mein di jati hai, call mein na do to wohi use hoti hai.<br>
+<br>
+**Q8. [Functions] Inline function ka faida kya hai?**<br>
+- A. Chhoti function call ka overhead kam hota hai<br>
+- B. File size hamesha kam hota hai<br>
+- C. Loop khatam ho jata hai<br>
+- D. Pointer ban jata hai<br>
+- **Jawab: A. Chhoti function call ka overhead kam hota hai** — Inline mein code call wali jagah expand ho sakta hai, call overhead bachta hai.<br>
+<br>
+**Q9. [Functions] Function prototype ka kaam kya hai?**<br>
+- A. Function chalana<br>
+- B. Compiler ko naam, return type aur parameters pehle batana<br>
+- C. Variable delete karna<br>
+- D. File kholna<br>
+- **Jawab: B. Compiler ko naam, return type aur parameters pehle batana** — Prototype compiler ko pehle se signature bata deta hai.<br>
+<br>
+**Q10. [Functions] void return type ka matlab kya hai?**<br>
+- A. Function kuch return nahi karta<br>
+- B. Function 0 return karta hai<br>
+- C. Function pointer return karta hai<br>
+- D. Function band ho jata hai<br>
+- **Jawab: A. Function kuch return nahi karta** — void matlab koi value wapas nahi aati.<br>
+<br>
+**Q11. [Pointers] Pointer variable kya store karta hai?**<br>
+- A. Sirf integer value<br>
+- B. Kisi variable ka memory address<br>
+- C. File ka naam<br>
+- D. Loop ki tadaad<br>
+- **Jawab: B. Kisi variable ka memory address** — Pointer address rakhta hai, us address par rakhi value nahi.<br>
+<br>
+**Q12. [Pointers] int x = 5; int *p = &amp;x; mein *p ki value kya hogi?**<br>
+- A. x ka address<br>
+- B. 5<br>
+- C. p ka address<br>
+- D. 0<br>
+- **Jawab: B. 5** — *p dereference hai — p jis address ko point karta hai wahan ki value, yani 5.<br>
+<br>
+**Q13. [Pointers] &amp; operator variable ke saath kya deta hai?**<br>
+- A. Value double<br>
+- B. Variable ka address<br>
+- C. Variable ka size<br>
+- D. Type<br>
+- **Jawab: B. Variable ka address** — &amp; address-of operator hai.<br>
+<br>
+**Q14. [Pointers] NULL pointer ka matlab kya hai?**<br>
+- A. Pointer kisi valid address ko point nahi karta<br>
+- B. Pointer 100 ko point karta hai<br>
+- C. Pointer delete ho gaya<br>
+- D. Pointer array hai<br>
+- **Jawab: A. Pointer kisi valid address ko point nahi karta** — NULL kisi valid jagah ki taraf ishara nahi karta; dereference karna ghalat hai.<br>
+<br>
+**Q15. [Pointers] Array ka naam aam tor par kis cheez ki tarah behave karta hai?**<br>
+- A. Pehle element ke address ki tarah<br>
+- B. Aakhri element ki tarah<br>
+- C. Size ki tarah<br>
+- D. Function ki tarah<br>
+- **Jawab: A. Pehle element ke address ki tarah** — arr aur &amp;arr[0] aam tor par ek hi address dete hain.<br>
+<br>
+**Q16. [Pointers] p++ karne se pointer kitna aage barhta hai?**<br>
+- A. Hamesha 1 byte<br>
+- B. Apne data type ke size ke barabar<br>
+- C. 10 bytes<br>
+- D. Bilkul nahi<br>
+- **Jawab: B. Apne data type ke size ke barabar** — Pointer arithmetic type ke size ke hisab se hoti hai, maslan int pointer 4 bytes (aam system par).<br>
+<br>
+**Q17. [Pointers] Reference aur pointer mein ek bara farq kya hai?**<br>
+- A. Reference ko initialize karna lazmi hai aur wo dusri variable ko refer nahi kar sakti bad mein<br>
+- B. Pointer kabhi change nahi hota<br>
+- C. Reference address store karti hai alag se hamesha<br>
+- D. Dono bilkul ek hain<br>
+- **Jawab: A. Reference ko initialize karna lazmi hai aur wo dusri variable ko refer nahi kar sakti bad mein** — Reference ek hi variable ka dusra naam hai; pointer dusre address par ja sakta hai.<br>
+<br>
+**Q18. [Pointers] int *p; declare karke baghair initialize kiye *p = 10; likhna kaisa hai?**<br>
+- A. Bilkul sahi<br>
+- B. Khatarnak — p kisi ghalat address ko point kar sakta hai<br>
+- C. Compiler khud memory de dega<br>
+- D. Sirf slow hota hai<br>
+- **Jawab: B. Khatarnak — p kisi ghalat address ko point kar sakta hai** — Uninitialized (wild) pointer par likhna undefined behaviour hai.<br>
+<br>
+**Q19. [Dynamic Memory] Heap par ek int ke liye memory lene ka sahi tareeqa kaun sa hai?**<br>
+- A. int *p = new int;<br>
+- B. int p = new;<br>
+- C. new int p;<br>
+- D. malloc int p;<br>
+- **Jawab: A. int *p = new int;** — new int heap par jagah deta hai aur address pointer mein aata hai.<br>
+<br>
+**Q20. [Dynamic Memory] new se li gayi ek value ki memory wapas karne ke liye kya use hota hai?**<br>
+- A. free p;<br>
+- B. delete p;<br>
+- C. remove p;<br>
+- D. clear p;<br>
+- **Jawab: B. delete p;** — new ke muqabil delete, new[] ke muqabil delete[].<br>
+<br>
+**Q21. [Dynamic Memory] Dynamic array banane ka sahi syntax kaun sa hai?**<br>
+- A. int *a = new int[10];<br>
+- B. int a = new[10];<br>
+- C. new int a[10];<br>
+- D. int *a = int[10];<br>
+- **Jawab: A. int *a = new int[10];** — new int[10] das ints ki dynamic array deta hai.<br>
+<br>
+**Q22. [Dynamic Memory] Dynamic array ki memory wapas karne ka sahi tareeqa?**<br>
+- A. delete a;<br>
+- B. delete[] a;<br>
+- C. free[] a;<br>
+- D. a.delete();<br>
+- **Jawab: B. delete[] a;** — Array ke liye delete[] lazmi hai, warna sirf pehla element sahi tor par release hota hai.<br>
+<br>
+**Q23. [Dynamic Memory] Memory leak kab hota hai?**<br>
+- A. new ki memory delete na ki jaye aur address bhi kho jaye<br>
+- B. Loop zyada chale<br>
+- C. File band na ho sirf<br>
+- D. Variable ka naam lamba ho<br>
+- **Jawab: A. new ki memory delete na ki jaye aur address bhi kho jaye** — Memory li, wapas na ki, pointer bhi gaya — ye leak hai.<br>
+<br>
+**Q24. [Dynamic Memory] Dangling pointer kise kehte hain?**<br>
+- A. Jo delete ho chuki memory ko point kare<br>
+- B. Jo NULL ho<br>
+- C. Jo array ko point kare<br>
+- D. Jo const ho<br>
+- **Jawab: A. Jo delete ho chuki memory ko point kare** — Delete ke baad pointer purane address par reh jaye to dangling kehlata hai; use karna ghalat hai.<br>
+<br>
+**Q25. [Dynamic Memory] new fail ho jaye (memory na mile) to aam tor par kya hota hai?**<br>
+- A. Program khamoshi se chalta rehta hai<br>
+- B. bad_alloc exception / error<br>
+- C. Variable 0 ho jati hai<br>
+- D. File ban jati hai<br>
+- **Jawab: B. bad_alloc exception / error** — Modern C++ mein new fail par std::bad_alloc throw hota hai.<br>
+<br>
+**Q26. [Structures] Structure (struct) ka maqsad kya hai?**<br>
+- A. Sirf ek type ka data rakhna<br>
+- B. Mukhtalif types ke data ko ek unit mein jorna<br>
+- C. Loop chalana<br>
+- D. File parhna<br>
+- **Jawab: B. Mukhtalif types ke data ko ek unit mein jorna** — Maslan Student struct mein naam (string), umar (int), GPA (float) ek saath.<br>
+<br>
+**Q27. [Structures] Struct ke member ko object se access karne ke liye kaun sa operator hai?**<br>
+- A. -&gt; sirf<br>
+- B. . (dot)<br>
+- C. ::<br>
+- D. #<br>
+- **Jawab: B. . (dot)** — s.name jaisa dot operator; pointer ho to -&gt; use hota hai.<br>
+<br>
+**Q28. [Structures] Struct ke pointer se member access ka sahi tareeqa?**<br>
+- A. p.name<br>
+- B. p-&gt;name<br>
+- C. p::name<br>
+- D. *p.name hamesha ghalat<br>
+- **Jawab: B. p-&gt;name** — p-&gt;name matlab (*p).name hai.<br>
+<br>
+**Q29. [Structures] Struct aur array mein bunyadi farq kya hai?**<br>
+- A. Array ek hi type, struct mukhtalif types rakh sakta hai<br>
+- B. Struct sirf numbers rakhta hai<br>
+- C. Array function hai<br>
+- D. Koi farq nahi<br>
+- **Jawab: A. Array ek hi type, struct mukhtalif types rakh sakta hai** — Array homogeneous, struct heterogeneous data ke liye hai.<br>
+<br>
+**Q30. [Structures] C++ mein struct ke members by default kaun se access mein hote hain?**<br>
+- A. private<br>
+- B. public<br>
+- C. protected<br>
+- D. static<br>
+- **Jawab: B. public** — Struct mein default public, class mein default private hota hai.<br>
+<br>
+**Q31. [File Handling] File parhne ke liye kaun si class use hoti hai?**<br>
+- A. ofstream<br>
+- B. ifstream<br>
+- C. iostream sirf<br>
+- D. fstream sirf likhne ke liye<br>
+- **Jawab: B. ifstream** — ifstream input file stream hai; ofstream likhne ke liye.<br>
+<br>
+**Q32. [File Handling] File handling ke liye kaun si header file include karte hain?**<br>
+- A. &lt;fstream&gt;<br>
+- B. &lt;cmath&gt;<br>
+- C. &lt;cstring&gt; sirf<br>
+- D. &lt;cstdlib&gt; sirf<br>
+- **Jawab: A. &lt;fstream&gt;** — ifstream/ofstream/fstream &lt;fstream&gt; mein hain.<br>
+<br>
+**Q33. [File Handling] ios::app mode ka matlab kya hai?**<br>
+- A. File delete kar do<br>
+- B. Naya data file ke aakhir mein joro (append)<br>
+- C. File sirf parho<br>
+- D. Binary mode<br>
+- **Jawab: B. Naya data file ke aakhir mein joro (append)** — Append mode purana data rakhta hai, naya aakhir mein likhta hai.<br>
+<br>
+**Q34. [File Handling] File khuli hai ya nahi, check karne ka tareeqa?**<br>
+- A. file.is_open()<br>
+- B. file.open_check()<br>
+- C. file.exists()<br>
+- D. check(file)<br>
+- **Jawab: A. file.is_open()** — is_open() true/false deta hai; na khule to error handle karna chahiye.<br>
+<br>
+**Q35. [File Handling] File band karne ke liye kaun sa function hai?**<br>
+- A. file.stop()<br>
+- B. file.close()<br>
+- C. file.end()<br>
+- D. file.finish()<br>
+- **Jawab: B. file.close()** — close() data flush karke file band karta hai.<br>
+<br>
+**Q36. [File Handling] ofstream se file kholne par default mode mein purana data kya hota hai?**<br>
+- A. Waisa hi rehta hai<br>
+- B. Truncate ho jata hai (mit jata hai)<br>
+- C. Double ho jata hai<br>
+- D. Encrypt ho jata hai<br>
+- **Jawab: B. Truncate ho jata hai (mit jata hai)** — Default ios::out purani file ko khali karke likhta hai; bachana ho to app mode use karen.<br>
+<br>
+**Q37. [File Handling] File ke aakhir (end of file) tak parhne ka aam tareeqa?**<br>
+- A. while (file &gt;&gt; x) { ... }<br>
+- B. for hamesha 100 bar<br>
+- C. if (file) sirf ek bar<br>
+- D. goto<br>
+- **Jawab: A. while (file &gt;&gt; x) { ... }** — Extraction fail hote hi loop ruk jata hai, ye mehfooz tareeqa hai.<br>
+<br>
+**Q38. [Classes] Class kya hai?**<br>
+- A. Ek object<br>
+- B. Objects banane ka blueprint / user-defined type<br>
+- C. Sirf function<br>
+- D. Header file<br>
+- **Jawab: B. Objects banane ka blueprint / user-defined type** — Class design hai, object us design se bani asal cheez.<br>
+<br>
+**Q39. [Classes] Object kise kehte hain?**<br>
+- A. Class ki instance<br>
+- B. Class ka naam<br>
+- C. Sirf data member<br>
+- D. Comment<br>
+- **Jawab: A. Class ki instance** — Student s1; mein s1 Student class ka object hai.<br>
+<br>
+**Q40. [Classes] Encapsulation ka matlab kya hai?**<br>
+- A. Data aur functions ko ek unit mein band karna aur data chhupana<br>
+- B. Sab kuch public karna<br>
+- C. Loop ko chhupana<br>
+- D. File band karna<br>
+- **Jawab: A. Data aur functions ko ek unit mein band karna aur data chhupana** — Private data + public functions se data mehfooz rehta hai.<br>
+<br>
+**Q41. [Classes] Class ke members by default kaun se access mein hote hain?**<br>
+- A. public<br>
+- B. private<br>
+- C. protected<br>
+- D. friend<br>
+- **Jawab: B. private** — Class mein default private hota hai.<br>
+<br>
+**Q42. [Classes] Member function ko class ke bahar define karne mein kaun sa operator use hota hai?**<br>
+- A. . <br>
+- B. -&gt;<br>
+- C. :: (scope resolution)<br>
+- D. #<br>
+- **Jawab: C. :: (scope resolution)** — void Student::display() jaisi definition mein :: lagta hai.<br>
+<br>
+**Q43. [Classes] this pointer kya hai?**<br>
+- A. Current object ka address rakhta hai<br>
+- B. File ka pointer<br>
+- C. NULL pointer<br>
+- D. Static variable<br>
+- **Jawab: A. Current object ka address rakhta hai** — Har non-static member function mein this current object ko point karta hai.<br>
+<br>
+**Q44. [Constructors] Constructor ka kaam kya hai?**<br>
+- A. Object khatam karna<br>
+- B. Object bante hi usay initialize karna<br>
+- C. File kholna<br>
+- D. Loop chalana<br>
+- **Jawab: B. Object bante hi usay initialize karna** — Constructor object ki ibtidai values set karta hai.<br>
+<br>
+**Q45. [Constructors] Constructor ka naam kaisa hota hai?**<br>
+- A. main jaisa<br>
+- B. Class ke naam jaisa<br>
+- C. Koi bhi naam<br>
+- D. constructor lafz lazmi<br>
+- **Jawab: B. Class ke naam jaisa** — Constructor ka naam bilkul class ke naam jaisa hota hai, return type nahi hota.<br>
+<br>
+**Q46. [Constructors] Default constructor kise kehte hain?**<br>
+- A. Jo koi argument nahi leta<br>
+- B. Jo sab se lamba ho<br>
+- C. Jo file parhe<br>
+- D. Jo static ho<br>
+- **Jawab: A. Jo koi argument nahi leta** — Baghair argument wala constructor default kehlata hai.<br>
+<br>
+**Q47. [Constructors] Parameterized constructor ka faida kya hai?**<br>
+- A. Object bante waqt apni values di ja sakti hain<br>
+- B. Program tez hota hai hamesha<br>
+- C. Destructor nahi chahiye<br>
+- D. Pointer ban jata hai<br>
+- **Jawab: A. Object bante waqt apni values di ja sakti hain** — Student s(&quot;Ali&quot;, 20); jaisi initialization mumkin hoti hai.<br>
+<br>
+**Q48. [Constructors] Destructor ka naam kaisa likha jata hai?**<br>
+- A. ~ClassName<br>
+- B. ClassName~<br>
+- C. delete ClassName<br>
+- D. !ClassName<br>
+- **Jawab: A. ~ClassName** — Tilde (~) ke saath class ka naam, maslan ~Student().<br>
+<br>
+**Q49. [Constructors] Destructor kab chalta hai?**<br>
+- A. Object bante waqt<br>
+- B. Object ki life khatam hone par (scope khatam / delete)<br>
+- C. Har function call par<br>
+- D. Program shuru mein<br>
+- **Jawab: B. Object ki life khatam hone par (scope khatam / delete)** — Destructor safai ka kaam karta hai, maslan dynamic memory delete karna.<br>
+<br>
+**Q50. [Constructors] Constructor overloading mumkin hai?**<br>
+- A. Nahi, sirf ek constructor hota hai<br>
+- B. Haan, mukhtalif parameters ke saath kai constructors ho sakte hain<br>
+- C. Sirf destructor overload hota hai<br>
+- D. Sirf main mein<br>
+- **Jawab: B. Haan, mukhtalif parameters ke saath kai constructors ho sakte hain** — Default aur parameterized dono ek class mein ho sakte hain.<br>
+<br>
+**Q51. [Operator Overloading] Operator overloading ka matlab kya hai?**<br>
+- A. Operator ko delete karna<br>
+- B. User-defined type (class) ke liye operator ka matlab define karna<br>
+- C. Do operators ek saath likhna<br>
+- D. Loop mein operator<br>
+- **Jawab: B. User-defined type (class) ke liye operator ka matlab define karna** — Maslan do Complex objects ko + se jorna define karna.<br>
+<br>
+**Q52. [Operator Overloading] Kaun sa operator overload nahi ho sakta?**<br>
+- A. +<br>
+- B. ==<br>
+- C. :: (scope resolution)<br>
+- D. &lt;&lt;<br>
+- **Jawab: C. :: (scope resolution)** — ::, ., .* aur ?: overload nahi hote.<br>
+<br>
+**Q53. [Operator Overloading] Operator function ka keyword kaun sa hai?**<br>
+- A. operator<br>
+- B. overload<br>
+- C. define<br>
+- D. friend sirf<br>
+- **Jawab: A. operator** — Maslan Complex operator+(Complex c) jaisi shakal hoti hai.<br>
+<br>
+**Q54. [Templates] Template ka bunyadi faida kya hai?**<br>
+- A. Ek hi code mukhtalif data types ke liye kaam kare<br>
+- B. Program chhota dikhe sirf<br>
+- C. File tez khule<br>
+- D. Pointer khatam ho jaye<br>
+- **Jawab: A. Ek hi code mukhtalif data types ke liye kaam kare** — Generic programming — int, float, double sab ke liye ek function.<br>
+<br>
+**Q55. [Templates] Function template ki shuruaat aam tor par kaise hoti hai?**<br>
+- A. template &lt;typename T&gt;<br>
+- B. generic T<br>
+- C. type T function<br>
+- D. class T sirf<br>
+- **Jawab: A. template &lt;typename T&gt;** — template &lt;typename T&gt; ke baad T type ki jagah use hota hai.<br>
+<br>
+**Q56. [Templates] Class template ki misaal kaun si hai?**<br>
+- A. vector&lt;int&gt;<br>
+- B. int x;<br>
+- C. for loop<br>
+- D. struct sirf<br>
+- **Jawab: A. vector&lt;int&gt;** — std::vector ek class template hai, &lt;int&gt; us ki type hai.<br>
+<br>
+**Q57. [Strings] C-string ka aakhir kis character se pehchana jata hai?**<br>
+- A. &#x27;\n&#x27;<br>
+- B. &#x27;\0&#x27; (null character)<br>
+- C. &#x27; &#x27; space<br>
+- D. &#x27;.&#x27;<br>
+- **Jawab: B. &#x27;\0&#x27; (null character)** — Null character string ka end batata hai.<br>
+<br>
+**Q58. [Strings] string class ke liye kaun si header file hai?**<br>
+- A. &lt;string&gt;<br>
+- B. &lt;cstring&gt; sirf C functions ke liye<br>
+- C. &lt;fstream&gt;<br>
+- D. &lt;cmath&gt;<br>
+- **Jawab: A. &lt;string&gt;** — std::string &lt;string&gt; mein hai; &lt;cstring&gt; C-style functions ke liye hai.<br>
+<br>
+**Q59. [Strings] string s = &quot;VU&quot;; s.length() kya dega?**<br>
+- A. 1<br>
+- B. 2<br>
+- C. 3<br>
+- D. 0<br>
+- **Jawab: B. 2** — &quot;VU&quot; mein 2 characters hain.<br>
+<br>
+**Q60. [Strings] Do strings ko jorne (concatenate) ke liye string class mein kaun sa operator kaam karta hai?**<br>
+- A. +<br>
+- B. *<br>
+- C. -<br>
+- D. /<br>
+- **Jawab: A. +** — s1 + s2 dono strings ko jor deta hai.<br>
+<br>
+## Short Questions (15)<br>
+<br>
+**S1. Pass by value aur pass by reference mein farq likhen.**<br>
+Jawab: Pass by value mein copy jati hai, asal variable change nahi hoti. Pass by reference (int &amp;x) mein asal variable hi function ko milti hai, change caller par bhi lagta hai. Jab function ko asal value badalni ho (maslan swap) to reference use karen.<br>
+<br>
+**S2. Function overloading ki shart aur misaal likhen.**<br>
+Jawab: Naam ek, parameters ki tadaad ya types mukhtalif hon. Misaal: int add(int,int) aur double add(double,double). Sirf return type badalna overloading nahi.<br>
+<br>
+**S3. Recursion kya hai? Base case kyun lazmi hai?**<br>
+Jawab: Function ka khud ko call karna recursion hai. Base case rukne ki shart hai; na ho to infinite calls aur stack overflow ho jata hai.<br>
+<br>
+**S4. Pointer aur reference mein farq likhen.**<br>
+Jawab: Pointer address store karta hai, NULL ho sakta hai, dusre address par ja sakta hai. Reference kisi variable ka dusra naam hai, initialize karna lazmi hai, bad mein dusri variable ko refer nahi kar sakti.<br>
+<br>
+**S5. new aur delete ka jora samjhayen.**<br>
+Jawab: new heap par memory deta hai, delete wo memory wapas karta hai. Array ke liye new[] ke saath delete[] lazmi hai. Delete na karna memory leak, delete ke baad use karna dangling pointer hai.<br>
+<br>
+**S6. Structure ki tareef misaal se likhen.**<br>
+Jawab: Struct mukhtalif types ke data ko ek unit mein jorta hai. Misaal: struct Student { string name; int age; float gpa; }; phir Student s; s.name = &quot;Ali&quot;;<br>
+<br>
+**S7. ifstream aur ofstream mein farq likhen.**<br>
+Jawab: ifstream file se parhta hai (input), ofstream file mein likhta hai (output). Dono &lt;fstream&gt; mein hain; kaam ke baad close() karen aur is_open() se check karen.<br>
+<br>
+**S8. ios::app aur default output mode mein farq likhen.**<br>
+Jawab: Default ofstream purani file truncate (khali) kar deta hai. ios::app purana data rakhta hai aur naya data aakhir mein jorta hai.<br>
+<br>
+**S9. Class aur object mein farq likhen.**<br>
+Jawab: Class blueprint/design hai (data + functions), object us ki instance hai. Maslan Student class hai, s1 aur s2 us ke objects hain.<br>
+<br>
+**S10. Constructor ki khasiyat likhen.**<br>
+Jawab: Naam class jaisa, return type nahi, object bante hi khud chalta hai, initialize karta hai. Default (baghair argument) aur parameterized dono ho sakte hain (overloading).<br>
+<br>
+**S11. Destructor kab chalta hai aur kyun zaroori hai?**<br>
+Jawab: Object ki life khatam hone par chalta hai (~ClassName). Dynamic memory jaisi resources wapas karne ke liye zaroori hai, warna leak hota hai.<br>
+<br>
+**S12. Encapsulation kya hai?**<br>
+Jawab: Data (private) aur us par kaam karne walay functions (public) ko ek class mein band karna. Bahar wala code data ko seedha nahi chher sakta, is se data mehfooz rehta hai.<br>
+<br>
+**S13. Operator overloading ki misaal likhen.**<br>
+Jawab: Class ke objects ke liye operator define karna, maslan do Complex numbers ke liye operator+ likhna taake c3 = c1 + c2 chal sake. :: aur . overload nahi hote.<br>
+<br>
+**S14. Template ka faida misaal se likhen.**<br>
+Jawab: Ek hi function mukhtalif types ke liye: template &lt;typename T&gt; T maximum(T a, T b) — int, float, double sab par chalega, alag alag function nahi likhne parte.<br>
+<br>
+**S15. C-string aur string class mein farq likhen.**<br>
+Jawab: C-string char array hai jo &#x27;\0&#x27; par khatam hoti hai, functions &lt;cstring&gt; mein hain. string class &lt;string&gt; mein hai, length(), + se jorna jaisi sahulatain deti hai aur mehfooz hai.<br>
+<br>
+## Long Questions (8)<br>
+<br>
+**L1. Functions par tafseeli note likhen: pass by value/reference, overloading, recursion.**<br>
+Jawab: Headings bana kar likhen: (1) Function ki tareef aur prototype, (2) Pass by value — copy, asal mehfooz, misaal; Pass by reference — &amp; parameter, asal change, swap ki misaal, (3) Overloading — naam ek parameters mukhtalif, sirf return type kafi nahi, (4) Recursion — base case + recursive case, factorial ka dry run (5! = 120), base case na ho to stack overflow, (5) Default arguments aur inline ka ek ek point. Har hisse mein chhoti code misaal lazmi likhen.<br>
+<br>
+**L2. Pointers aur dynamic memory par tafseeli note likhen.**<br>
+Jawab: (1) Pointer ki tareef, &amp; aur * operators, int x=5; int *p=&amp;x; *p=5, (2) Pointer arithmetic type ke size se, array aur pointer ka rishta, (3) NULL aur wild pointer ka khatra, (4) new/delete aur new[]/delete[] joray, dynamic array ki misaal, (5) Memory leak aur dangling pointer — wajah aur bachao (delete ke baad p=NULL). Diagram/labels marks barhate hain.<br>
+<br>
+**L3. File handling par tafseeli note likhen.**<br>
+Jawab: (1) Streams ka tasawwur, &lt;fstream&gt;, ifstream/ofstream/fstream, (2) File kholna, is_open() check, likhna (&lt;&lt;), parhna (&gt;&gt;), close(), (3) Modes: ios::in, ios::out (truncate), ios::app, ios::binary, (4) EOF tak parhne ka while(file&gt;&gt;x) tareeqa, (5) Aam ghaltiyan: file check na karna, close na karna, ghalat mode se data mit jana. Ek mukammal chhota program likhen jo naam file mein likhe aur wapas parhe.<br>
+<br>
+**L4. Structures par note likhen aur class se muqabla karen.**<br>
+Jawab: (1) Struct ki tareef aur syntax, members dot (.) se, pointer ho to -&gt; se, (2) Struct array ki misaal (30 students), (3) Struct function ko pass karna, (4) Class se farq: struct members default public, class default private; class mein encapsulation zyada mehfooz. Misaal ke saath table bana kar farq likhen.<br>
+<br>
+**L5. Classes, constructors aur destructors par tafseeli note likhen.**<br>
+Jawab: (1) Class/object, data members aur member functions, private/public, :: se bahar definition, this pointer, (2) Constructor: naam, return type nahi, default vs parameterized, overloading, (3) Destructor: ~ naam, kab chalta hai, dynamic memory ki safai, (4) Ek chhoti Student class ka mukammal code likhen jis mein constructor, display() aur destructor hon.<br>
+<br>
+**L6. Operator overloading aur templates ka intro likhen.**<br>
+Jawab: (1) Operator overloading ki wajah: user-defined type par + == &lt;&lt; chalana, operator keyword, kaun se operators overload nahi hote (::, ., ?:), Complex add ki misaal, (2) Templates: generic code, template &lt;typename T&gt;, function template maximum ki misaal int/float dono par, class template ki misaal vector&lt;int&gt;, (3) Faide: code dobara use, type safety. Dono mein code misaal lazmi.<br>
+<br>
+**L7. Strings par tafseeli note likhen.**<br>
+Jawab: (1) C-string: char array, &#x27;\0&#x27; terminator, aam functions (length, copy, compare) aur un ke khatre (buffer overflow), (2) string class: &lt;string&gt;, length(), + concatenation, == muqabla, input ke liye getline, (3) Muqabla table: mehfooz, asan, size khud manage. Misaal program: naam input lekar ulta print karna ya vowels ginna.<br>
+<br>
+**L8. Final Term ke liye ek mukammal program likhen jo functions, pointers, struct aur file handling use kare.**<br>
+Jawab: Misaal outline: struct Student {string name; int marks;}; dynamic array new Student[n] se banayen, function input() reference se data le, function average() pointer/array se hisab kare, result ofstream se file mein likhen, aakhir mein delete[] karen. Paper mein pehle plan 3-4 lines, phir saaf code, phir output ki misaal likhen. Comments har hisse par lagayen.<br>
+<br>
+## Abbreviations (bar bar aati hain)<br>
+<br>
+- **OOP** = Object Oriented Programming<br>
+- **I/O** = Input / Output<br>
+- **EOF** = End Of File<br>
+- **STL** = Standard Template Library<br>
+- **IDE** = Integrated Development Environment<br>
+- **CPU** = Central Processing Unit<br>
+- **RAM** = Random Access Memory<br>
+- **ASCII** = American Standard Code for Information Interchange<br>
+<br>
+## Study plan (24 Dec 2026 -&gt; 25 Jan 2027, Final Term tak)<br>
+- Din 1-5 (24-28 Dec): Functions gehraai se — pass by value/reference, overloading, recursion ke dry run<br>
+- Din 6-10 (29 Dec-2 Jan): Pointers aur references — &amp; * operators, pointer arithmetic, array-pointer rishta<br>
+- Din 11-14 (3-6 Jan): Dynamic memory (new/delete, leak, dangling) + Structures<br>
+- Din 15-18 (7-10 Jan): File handling — ifstream/ofstream, modes, mukammal program likhne ki mashq<br>
+- Din 19-23 (11-15 Jan): Classes/objects, constructors/destructors, encapsulation<br>
+- Din 24-27 (16-19 Jan): Operator overloading intro, templates intro, strings<br>
+- Din 28-31 (20-23 Jan): Roz 60 MCQs revision, short/long likh kar mashq, kamzor topics repeat<br>
+- 24 Jan: Sirf halki revision, abbreviations, jaldi sona. 25 Jan se Final Term start.<br>
+<br>
+## Sources (syllabus/topic confirm karne ke liye)<br>
+- VU Academic Calendar: https://www.vu.edu.pk/StudentServices/AcademicCalendar<br>
+- VU Open Courseware: https://ocw.vu.edu.pk/ (CS201 course page se lecture list confirm karen)<br>
+- VU Courses Catalogue: https://vu.edu.pk/AcademicPrograms/CoursesCatalogue<br>
+- Note: Exact lecture split VULMS announcement se confirm karen. Ye file original hai, kisi handout/file ki copy nahi.</div>
+<footer><p>Students se guzarish: channel ko like, subscribe aur share zaroor karen. Aap ka share kisi student ki life badal sakta hai. Sab ka bhala karo — jo kisi ka faida karta hai, qudrat us ka faida karti hai.</p></footer>
+</body></html>
