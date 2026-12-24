@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CS201 Handout Highlights Final Term | VU</title>
+<meta name="description" content="CS201 handout highlights Final Term Lectures 23-45 for VU Pakistan students: pointers, functions, file handling, classes.">
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.6;color:#111}@media print{a{color:#111}}</style></head>
+<body><p><a href="../../website/index.html">VU Study Home</a> | <button onclick="window.print()">Print / PDF save karo</button></p><div># CS201 Handout Highlights — Final Term (Lectures 23-45)<br>
+<br>
+Audience: Pakistan ke Virtual University students. Ye highlights apne alfaaz mein likhi gayi hain — handout ki copy-paste nahi, sirf important points ki samajh hai. Copyright clear hai.<br>
+<br>
+**Syllabus split: CS201 handout mein kul 45 lectures (Lecture 1-45) hain. Standard split — Mid Term: Lectures 1-22, Final Term: Lectures 23-45. Exact split VULMS announcement se confirm karen, kyun ke VU kabhi kabhi lecture range adjust kar sakta hai.**<br>
+<br>
+## Sab se important points<br>
+- **Functions:** Pass by value = copy, asal mehfooz. Pass by reference (int &amp;x) = asal change hoti hai. Swap jaisay kaam reference se hote hain.<br>
+- **Overloading:** Naam ek, parameters mukhtalif. Sirf return type badalna overloading nahi.<br>
+- **Recursion:** Base case (rukne ki shart) + recursive case. Base case na ho to stack overflow.<br>
+- **Pointers:** Pointer address rakhta hai. &amp; address deta hai, * us address ki value. NULL ya wild pointer ko dereference karna ghalat hai.<br>
+- **Pointer arithmetic:** p++ type ke size ke hisab se aage barhta hai. Array ka naam pehle element ka address hai.<br>
+- **Dynamic memory:** new ke saath delete, new[] ke saath delete[]. Delete na karna = memory leak. Delete ke baad use = dangling pointer.<br>
+- **Structures:** Mukhtalif types ek unit mein. Member dot (.) se, pointer ho to -&gt; se. Struct members default public.<br>
+- **File handling:** ifstream parhta hai, ofstream likhta hai, header &lt;fstream&gt;. is_open() check, close() lazmi. Default mode file truncate karta hai; bachana ho to ios::app.<br>
+- **Classes:** Class blueprint, object instance. Members default private — yehi encapsulation ki bunyad hai. Bahar definition mein :: lagta hai, this current object ko point karta hai.<br>
+- **Constructor/Destructor:** Constructor naam class jaisa, return type nahi, object bante hi chalta hai. Destructor ~ClassName, life khatam hone par safai karta hai.<br>
+- **Operator overloading:** Class ke liye operator ka matlab define karna (operator keyword). ::, ., ?: overload nahi hote.<br>
+- **Templates:** template &lt;typename T&gt; — ek code, kai types. vector&lt;int&gt; class template ki misaal hai.<br>
+- **Strings:** C-string &#x27;\0&#x27; par khatam hoti hai. string class (&lt;string&gt;) mehfooz hai: length(), + se jorna, == muqabla.<br>
+<br>
+## Syntax patterns (yaad karne walay)<br>
+- `void swap(int &amp;a, int &amp;b)` — reference parameters<br>
+- `int *p = &amp;x;` phir `*p` value, `p` address<br>
+- `int *a = new int[10];` ... `delete[] a;`<br>
+- `struct Student { string name; int marks; };` phir `s.name`<br>
+- `ofstream out(&quot;result.txt&quot;, ios::app); if (out.is_open()) { out &lt;&lt; data; out.close(); }`<br>
+- `class Student { private: int marks; public: Student(int m); void display(); };`<br>
+- `template &lt;typename T&gt; T maximum(T a, T b) { return (a &gt; b) ? a : b; }`<br>
+<br>
+## Definitions (ek line mein)<br>
+- **Pointer:** Address store karne wala variable.<br>
+- **Reference:** Kisi variable ka dusra naam.<br>
+- **Memory leak:** Li gayi dynamic memory wapas na karna aur address kho dena.<br>
+- **Encapsulation:** Data aur functions ko class mein band karke data chhupana.<br>
+- **Constructor:** Object bante hi initialize karne wala khaas function.<br>
+- **Template:** Type ko parameter bana kar generic code likhne ka tareeqa.<br>
+<br>
+## Common mistakes<br>
+- new[] ke saath delete (baghair []) likhna.<br>
+- File khulne ka is_open() check na karna; default mode mein purana data mit jana bhool jana.<br>
+- Constructor mein return type likhna; destructor ka naam ~ ke baghair likhna.<br>
+- Overloading samajh kar sirf return type badal dena.<br>
+- Pointer ko initialize kiye baghair *p par value likhna.<br>
+- Recursion mein base case bhool jana.<br>
+<br>
+## Revision mashwara<br>
+Har topic ka ek chhota program khud likhen, sirf parhen nahi. Final Term 25 January 2027 se hai — official calendar: https://www.vu.edu.pk/StudentServices/AcademicCalendar — exact lecture split VULMS announcement se confirm karen.</div>
+<footer><p>Students se guzarish: channel ko like, subscribe aur share zaroor karen. Aap ka share kisi student ki life badal sakta hai. Sab ka bhala karo — jo kisi ka faida karta hai, qudrat us ka faida karti hai.</p></footer>
+</body></html>
